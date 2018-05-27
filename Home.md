@@ -2,7 +2,7 @@ Welcome to the friendmanagement wiki!
 
 Run this project.
 
-Create DB name with test using postgres.
+Create DB name with "test" using postgres.
 User: admin
 Password: admin
 
